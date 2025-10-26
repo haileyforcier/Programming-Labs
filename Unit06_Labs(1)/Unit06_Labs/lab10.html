@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Unit 6: Lab 10 - Stopping Loops</title>
+    <link rel="stylesheet" href="css/styles.css" type="text/css">
+  </head>
+  <body>
+    <div id="wrapper">
+      <header>
+        <h1>Programming Fundamentals</h1>
+        <h2>Unit 6: Lab 10 - Stopping Loops</h2>
+      </header>
+
+      <main>
+        <!-- YOUR NAME STARTS HERE -->
+        <p>
+          Name: Hailey Forcier
+        </p>
+        <!-- YOUR NAME ENDS HERE -->
+
+        <h3>Step 1) Problem Statement</h3>
+<pre class="pseudocode">
+1. PROBLEM STATEMENT: 
+Write a program that totals up non-zero numbers. In a loop, ask a user to enter a number 
+that's either greater than zero or ask them to enter zero to quit. Each entered number 
+that is greater than 0 should be added to a total variable. When the user enters 0, 
+then terminate the loop and output the total. Then say "Good Bye." Use the example output 
+as your guide.
+
+Nouns: non-zero numbers, zero to quit, total, "Good Bye."
+
+Verbs: ask, enter, terminate, output
+
+</pre>
+
+        <h3>Step 2) Defining Diagram</h3>
+<pre class="pseudocode">
+INPUT: 
+number
+
+PROCESSING:
+prompt for number
+check if > 0
+if yes, add
+if no, terminate
+display totalNumber
+"Good Bye."
+
+OUTPUT:
+totalNumber
+
+</pre>
+
+        <h3>Step 3) Solution Algorithm</h3>
+<pre class="pseudocode">
+SOLUTION ALGORITHM:
+totalNonZeroNumber
+  initialize total variable to 0
+  prompt user for number
+
+  WHILE number is !== to 0
+  IF number >  0
+    add number to total
+  ELSE
+    terminate the loop
+  ENDIF
+  
+  prompt user for another number
+  ENDWHILE
+  
+  output total
+  output "Good Bye."
+END
+</pre>
+
+        <h3>Step 4) Test Cases</h3>
+<pre class="pseudocode">
+VARIABLES: number
+
+TEST CASE 1: 
+  INPUT VALUES: 2, 3
+  
+  YOUR EXPECTED RESULT - (Fill this out before you test your code):
+  Number entered: 2.
+  Number entered: 3.
+  Total of all numbers entered: 5.
+  Good Bye.
+  The JavaScript file for this page is: "/Unit06_Labs/js/lab10firstLoopStopIf.js"
+
+  YOUR ACTUAL RESULT - (Fill this out after you test your code):
+  Number entered: 2.
+  Number entered: 3.
+  Total of all numbers entered: 5.
+  Good Bye.
+  The JavaScript file for this page is: "/Unit06_Labs/js/lab10firstLoopStopIf.js"
+
+TEST CASE 2:
+  INPUT VALUES: -1, 3, 9
+  
+  YOUR EXPECTED RESULT - (Fill this out before you test your code):
+  Please give a positive number.
+  Number entered: 3.
+  Number entered: 9.
+  Total of all numbers entered: 12.
+  Good Bye.
+  The JavaScript file for this page is: "/Unit06_Labs/js/lab10firstLoopStopIf.js"
+
+  YOUR ACTUAL RESULT - (Fill this out after you test your code):
+  Please give a positive number.
+  Number entered: 3.
+  Number entered: 9.
+  Total of all numbers entered: 12.
+  Good Bye.
+  The JavaScript file for this page is: "/Unit06_Labs/js/lab10firstLoopStopIf.js"
+
+TEST CASE 3:
+  INPUT VALUES: 30, 20, 10
+  
+  YOUR EXPECTED RESULT - (Fill this out before you test your code):
+  Number entered: 30.
+  Number entered: 20.
+  Number entered: 10.
+  Total of all numbers entered: 60.
+  Good Bye.
+  The JavaScript file for this page is: "/Unit06_Labs/js/lab10firstLoopStopIf.js"
+
+  YOUR ACTUAL RESULT - (Fill this out after you test your code):
+  Number entered: 30.
+  Number entered: 20.
+  Number entered: 10.
+  Total of all numbers entered: 60.
+  Good Bye.
+  The JavaScript file for this page is: "/Unit06_Labs/js/lab10firstLoopStopIf.js"
+  
+</pre>
+
+        <h3>Step 5) JavaScript Code</h3>
+        <h3>Example Output</h3>
+        
+<pre class="output">
+Number entered:  12
+Number entered:  33
+Number entered:  55
+Number entered:  0
+Total of all numbers entered:  100
+Good bye!
+</pre>
+
+        <h3>Your Output:</h3>
+<pre class="output">
+<script src="js/lab10firstLoopStopIf.js"></script>
+</pre>
+      </main>
+    
+      <footer>
+        <small>Version 1.710</small>
+      </footer>
+    </div>
+  </body>
+</html>

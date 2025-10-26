@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Unit 6: Lab 6 - Arrays</title>
+    <link rel="stylesheet" href="css/styles.css" type="text/css">
+  </head>
+  <body>
+    <div id="wrapper">
+      <header>
+        <h1>Programming Fundamentals</h1>
+        <h2>Unit 6: Lab 6 - Arrays</h2>
+      </header>
+
+      <main>
+        <!-- YOUR NAME STARTS HERE -->
+        <p>
+          Name: Hailey Forcier
+        </p>
+        <!-- YOUR NAME ENDS HERE -->
+
+        <h3>Step 1) Problem Statement</h3>
+<pre class="pseudocode">
+1. Problem Statement:
+Write a program that asks for student usernames. Collect student usernames until 
+the user enters "done". Once all the data has been gathered, the program should 
+display the total number of records you collected. It should then convert the usernames 
+to student email addresses (by appending @student.cvtc.edu") and display the converted 
+addresses in a list as shown in the example output.
+
+Nouns: student usernames, user entry, total number of usernames, email addresses, list
+
+Verbs: ask, collect, enters, display, convert, list
+
+</pre>
+
+        <h3>Step 2) Defining Diagram</h3>
+<pre class="pseudocode">
+INPUT:
+userInput 
+
+PROCESSING:
+prompt user for input
+store input as array 
+calculate total inputs
+append "@student.cvtc.edu" to each array element
+
+OUTPUT:
+display converted addresses in a list
+
+</pre>
+
+        <h3>Step 3) Solution Algorithm</h3>
+<pre class="pseudocode">
+SOLUTION ALGORITHM:
+collectStudentEmails
+  initialize empty array
+  prompt user for userInput
+
+  WHILE userInput is not "done"
+    store userInput in studentUser array
+    prompt user for userInput
+  ENDWHILE
+
+  calculate totalNumberRecords = length of studentUser array
+  initialize empty array called studentEmails
+  
+  FOR each username in studentUser array
+    append "@student.cvtc.edu" to username and store in studentEmails array
+  ENDFOR
+
+  display totalNumberRecords
+  display studentEmails array
+END
+
+        <h3>Step 4) Test Cases</h3>
+<pre class="pseudocode">
+VARIABLES: userInput
+
+TEST CASE 1:
+  INPUT VALUES: hforcier
+  
+  YOUR EXPECTED RESULT - (Fill this out before you test your code):
+  You entered 1 usernames. Here are the email addresses:
+
+  hforcier@student.cvtc.edu
+
+  YOUR ACTUAL RESULT - (Fill this out after you test your code):
+  You entered 1 usernames. Here are the email addresses:
+
+  hforcier@student.cvtc.edu
+
+TEST CASE 2:
+  INPUT VALUES: hforcier, gforcier1
+  
+  YOUR EXPECTED RESULT - (Fill this out before you test your code):
+  You entered 2 usernames. Here are the email addresses:
+
+  hforcier@student.cvtc.edu
+  gforcier1@student.cvtc.edu
+
+  YOUR ACTUAL RESULT - (Fill this out after you test your code):
+  You entered 2 usernames. Here are the email addresses:
+
+  hforcier@student.cvtc.edu
+  gforcier1@student.cvtc.edu
+
+TEST CASE 3:
+  INPUT VALUES: hforcier, gforcier1, bsimpson
+  
+  YOUR EXPECTED RESULT - (Fill this out before you test your code):
+  You entered 3 usernames. Here are the email addresses:
+
+  hforcier@student.cvtc.edu
+  gforcier1@student.cvtc.edu
+  bsimpson@student.cvtc.edu
+
+  YOUR ACTUAL RESULT - (Fill this out after you test your code):
+  You entered 3 usernames. Here are the email addresses:
+
+  hforcier@student.cvtc.edu
+  gforcier1@student.cvtc.edu
+  bsimpson@student.cvtc.edu
+  
+</pre>
+
+        <h3>Step 5) JavaScript Code</h3>
+        <h3>Example Output</h3>
+        
+<pre class="output">
+You entered 3 usernames. Here are the email addresses:
+
+homer@student.cvtc.edu
+bart@student.cvtc.edu
+marge@student.cvtc.edu
+</pre>
+
+        <h3>Your Output</h3>
+        
+<pre class="output">
+<script src="js/lab06arrays.js"></script>
+</pre>
+      </main>
+    
+      <footer>
+        <small>Version 1.710</small>
+      </footer>
+    </div>
+  </body>
+</html>

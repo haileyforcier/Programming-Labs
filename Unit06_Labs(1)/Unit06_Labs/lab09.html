@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Unit 6: Lab 9 - Unknown Loop Count</title>
+    <link rel="stylesheet" href="css/styles.css" type="text/css">
+  </head>
+  <body>
+    <div id="wrapper">
+      <header>
+        <h1>Programming Fundamentals</h1>
+        <h2>Unit 6: Lab 9 - Unknown Loop Count</h2>
+      </header>
+
+      <main>
+        <!-- YOUR NAME STARTS HERE -->
+        <p>
+          Name: Hailey Forcier
+        </p>
+        <!-- YOUR NAME ENDS HERE -->
+
+        <h3>Step 1) Problem Statement</h3>
+<pre class="pseudocode">
+1. PROBLEM STATEMENT: 
+Write a JavaScript program that asks a user to enter a number. Use zero as a "sentinel" value. 
+In other words, compare the number to zero in the loop condition. If the number entered by 
+the user is not equal to zero, then keep going. Ask the user to enter another number, add it 
+to the original number, and store the result as a total. As long as the number entered by 
+the user is not 0, continue asking the user to enter another number, and add it to the total. 
+Once the user enters a zero then it's time to end the loop. As you progress through the loop, 
+display each of the numbers entered by the user. After the loop display the cumulative total 
+and display the sign off message "Good bye!". Use the example output as your guide.
+
+Nouns: number, sentinel value, add to original number, zero end loop, cumulative total, 
+sign off message, 
+
+Verbs: compare, entered, ask, add, store, display
+
+</pre>
+
+        <h3>Step 2) Defining Diagram</h3>
+<pre class="pseudocode">
+INPUT:
+number
+
+PROCESSING:
+while number not 0
+  prompt for number
+  add number to total
+display number
+display total
+display sign off message when number = 0
+
+OUTPUT:
+number, total, sign off message
+</pre>
+
+        <h3>Step 3) Solution Algorithm</h3>
+<pre class="pseudocode">
+SOLUTION ALGORITHM:
+calculateTotal
+  initialize total to 0
+  prompt user for a number
+
+  WHILE number !== to 0
+    add number to total
+    display number
+    Prompt user for another number
+  ENDWHILE
+
+  display cumulative total
+  display "Good bye!"
+END
+</pre>
+
+        <h3>Step 4) Test Cases</h3>
+<pre class="pseudocode">
+VARIABLES: number
+
+TEST CASE 1:
+  INPUT VALUES: 1, 2, 3, 4, 5, 0
+  
+  YOUR EXPECTED RESULT - (Fill this out before you test your code):
+  Number entered: 1
+  Number entered: 2
+  Number entered: 3
+  Number entered: 4
+  Number entered: 5
+  Number entered: 0
+  Total of all numbers entered: 15
+  Good bye!
+  The JavaScript file for this page is: "/Unit06_Labs/js/lab09unknownLoopCount.js"
+  YOUR ACTUAL RESULT - (Fill this out after you test your code):
+  Number entered: 1
+  Number entered: 2
+  Number entered: 3
+  Number entered: 4
+  Number entered: 5
+  Number entered: 0
+  Total of all numbers entered: 15
+  Good bye!
+  The JavaScript file for this page is: "/Unit06_Labs/js/lab09unknownLoopCount.js"
+TEST CASE 2:
+  INPUT VALUES: 9, 100, 356, 0
+  
+  YOUR EXPECTED RESULT - (Fill this out before you test your code):
+  Number entered: 9
+  Number entered: 100
+  Number entered: 356
+  Number entered: 0
+  Total of all numbers entered: 465
+  Good bye!
+  The JavaScript file for this page is: "/Unit06_Labs/js/lab09unknownLoopCount.js"
+  YOUR ACTUAL RESULT - (Fill this out after you test your code):
+  Number entered: 9
+  Number entered: 100
+  Number entered: 356
+  Number entered: 0
+  Total of all numbers entered: 465
+  Good bye!
+  The JavaScript file for this page is: "/Unit06_Labs/js/lab09unknownLoopCount.js"
+
+TEST CASE 3:
+  INPUT VALUES: -10, 20, 0
+  
+  YOUR EXPECTED RESULT - (Fill this out before you test your code):
+  Number entered: -10
+  Number entered: 20
+  Number entered: 0
+  Total of all numbers entered: 10
+  Good bye!
+  The JavaScript file for this page is: "/Unit06_Labs/js/lab09unknownLoopCount.js"
+  YOUR ACTUAL RESULT - (Fill this out after you test your code):
+  Number entered: -10
+  Number entered: 20
+  Number entered: 0
+  Total of all numbers entered: 10
+  Good bye!
+  The JavaScript file for this page is: "/Unit06_Labs/js/lab09unknownLoopCount.js"
+</pre>
+
+        <h3>Step 5) JavaScript Code</h3>
+        <h3>Example Output</h3>
+        
+<pre class="output">
+Number entered:  12
+Number entered:  33
+Number entered:  55
+Number entered:  0
+Total of all numbers entered:  100
+Good bye!
+</pre>
+
+        <h3>Your Output:</h3>
+<pre class="output">
+<script src="js/lab09unknownLoopCount.js"></script>
+</pre>
+      </main>
+    
+      <footer>
+        <small>Version 1.710</small>
+      </footer>
+    </div>
+  </body>
+</html>

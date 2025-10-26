@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Unit 6: Lab 3 - A For Loop Algorithm</title>
+    <link rel="stylesheet" href="css/styles.css" type="text/css">
+  </head>
+  <body>
+    <div id="wrapper">
+      <header>
+        <h1>Programming Fundamentals</h1>
+        <h2>Unit 6: Lab 3 - A For Loop Algorithm</h2>
+      </header>
+
+      <main>
+        <!-- YOUR NAME STARTS HERE -->
+        <p>
+          Name: Hailey Forcier
+        </p>
+        <!-- YOUR NAME ENDS HERE -->
+
+<h3>Step 1) Problem Statement</h3>
+<pre class="pseudocode">
+1. PROBLEM STATEMENT:
+A program is required that asks a user to enter a number for a "counter". The
+program then asks the user to enter numbers, one at a time, in a loop for the
+number of times specified in the counter. The program will output the counter
+number, each entered number, and after all numbers are entered, then output the
+average of the entered numbers.
+
+Nouns: loop counter number, entry number, average
+
+Verbs: ask, output, calculate average
+  
+</pre>
+
+<h3>Step 2) Defining Diagram</h3>
+<pre class="pseudocode">
+INPUT:
+  loopCounter
+  number
+  
+PROCESSING:
+  prompt a user for a loopCounter
+  convert loopCounter to a number
+  prompt a user for a numberIn for the loopCounter number of times
+  convert each numberIn
+  add each number to numberTotal
+  output the loopCounter, and each numberIn
+  calculate numberAverage after loop is done
+  output numberAverage
+  
+OUTPUT:
+  loopCounter
+  numberIn
+  numberAverage
+</pre>
+
+<h3>Step 3) Solution Algorithm</h3>
+<pre class="pseudocode">
+SOLUTION ALGORITHM:
+calculateAverage
+  prompt user for loopCounter
+  convert loopCounter to a number
+  
+  LOOP starting at 0 to loopCounter in increments of 1
+    prompt user for numberIn
+    convert numberIn to a number
+    add numberIn to numberTotal
+    output loopCounter and numberIn
+  END LOOP
+  
+  numberAverage = numberTotal/ loopCounter
+  output numberTotal and numberAverage
+END
+</pre>
+      </main>
+    
+      <footer>
+        <small>Version 1.710</small>
+      </footer>
+    </div>
+  </body>
+</html>
